@@ -1,0 +1,11 @@
+{
+  "name": "oralclin-landing",
+  "version": "1.0.0",
+  "description": "Landing page with contextual WhatsApp tracking",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
