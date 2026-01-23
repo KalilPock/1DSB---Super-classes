@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oralclin Odontologia Integrada - Implantes e Próteses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#005f73',
+                        secondary: '#0a9396',
+                        accent: '#94d2bd',
+                        light: '#e9d8a6',
+                        dark: '#001219'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" aria-label="Voltar ao início" class="text-2xl font-bold text-primary flex items-center gap-2 hover:text-secondary transition focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none rounded">
+                <i class="fas fa-tooth"></i> Oralclin
+            </a>
+            <nav class="hidden md:flex gap-6">
+                <a href="#home" class="hover:text-secondary transition rounded focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none p-1">Início</a>
+                <a href="#benefits" class="hover:text-secondary transition rounded focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none p-1">Por que nós?</a>
+                <a href="#specialties" class="hover:text-secondary transition rounded focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none p-1">Especialidades</a>
+                <a href="#testimonials" class="hover:text-secondary transition rounded focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none p-1">Depoimentos</a>
+                <a href="#contact" class="hover:text-secondary transition rounded focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none p-1">Contato</a>
+            </nav>
+            <button onclick="openWhatsApp('Vim pelo menu do site e quero agendar uma avaliação.')"
+                    class="bg-secondary text-white px-6 py-2 rounded-full font-semibold hover:bg-primary transition shadow-lg flex items-center gap-2 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-secondary focus-visible:outline-none"
+                    aria-label="Agendar avaliação pelo WhatsApp">
+                <i class="fab fa-whatsapp"></i> Agendar Agora
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="scroll-mt-28 pt-32 pb-20 bg-gradient-to-br from-gray-50 to-gray-200">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold text-primary mb-6 leading-tight">
+                    Implante Dentário em <span class="text-secondary">24 horas</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    Recupere seu sorriso com tecnologia de ponta, sem dor e recuperação rápida. Laboratório próprio e especialistas prontos para você.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="openWhatsApp('Tenho interesse em Implantes 24h e gostaria de uma avaliação.')"
+                            class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition shadow-xl flex items-center justify-center gap-2 transform hover:scale-105 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-green-600 focus-visible:outline-none"
+                            aria-label="Quero agendar avaliação de implantes">
+                        <i class="fab fa-whatsapp"></i> QUERO AGENDAR AVALIAÇÃO
+                    </button>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="bg-white p-2 rounded-2xl shadow-2xl rotate-2 hover:rotate-0 transition duration-500">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Paciente sorrindo com confiança" class="rounded-xl w-full object-cover h-[400px]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="scroll-mt-28 py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-primary mb-16">Por que escolher a Oralclin?</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Benefit 1 -->
+                <div class="text-center p-8 border rounded-xl hover:shadow-lg transition group">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary text-2xl group-hover:bg-secondary group-hover:text-white transition">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Implantes em 24h</h3>
+                    <p class="text-gray-600">Tecnologia exclusiva que permite a colocação da prótese definitiva em tempo recorde.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div class="text-center p-8 border rounded-xl hover:shadow-lg transition group">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary text-2xl group-hover:bg-secondary group-hover:text-white transition">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Laboratório Próprio</h3>
+                    <p class="text-gray-600">Mais agilidade e precisão na confecção do seu novo sorriso.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div class="text-center p-8 border rounded-xl hover:shadow-lg transition group">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6 text-secondary text-2xl group-hover:bg-secondary group-hover:text-white transition">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Atendimento Humanizado</h3>
+                    <p class="text-gray-600">Cuidado sem dor, com anestesia moderna e profissionais atenciosos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialties" class="scroll-mt-28 py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Nossas Especialidades</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <button onclick="openWhatsApp('Tenho interesse em Protocolo Dentário.')" class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition text-left group border border-transparent hover:border-secondary focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none">
+                    <h3 class="text-lg font-bold text-gray-800 group-hover:text-secondary mb-2">Protocolo Dentário</h3>
+                    <p class="text-sm text-gray-500">Solução completa para reabilitação oral.</p>
+                </button>
+                <button onclick="openWhatsApp('Tenho interesse em Facetas de Resina.')" class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition text-left group border border-transparent hover:border-secondary focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none">
+                    <h3 class="text-lg font-bold text-gray-800 group-hover:text-secondary mb-2">Facetas em Resina</h3>
+                    <p class="text-sm text-gray-500">Corrija imperfeições e melhore a estética.</p>
+                </button>
+                <button onclick="openWhatsApp('Tenho interesse em Invisalign.')" class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition text-left group border border-transparent hover:border-secondary focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none">
+                    <h3 class="text-lg font-bold text-gray-800 group-hover:text-secondary mb-2">Invisalign</h3>
+                    <p class="text-sm text-gray-500">Alinhadores invisíveis e modernos.</p>
+                </button>
+                <button onclick="openWhatsApp('Tenho interesse em Odontopediatria.')" class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition text-left group border border-transparent hover:border-secondary focus-visible:ring-2 focus-visible:ring-secondary focus-visible:outline-none">
+                    <h3 class="text-lg font-bold text-gray-800 group-hover:text-secondary mb-2">Odontopediatria</h3>
+                    <p class="text-sm text-gray-500">Cuidado especial para os pequenos.</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="scroll-mt-28 py-20 bg-primary text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">O que dizem nossos pacientes</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="mb-6 italic">"Fiz o meu tratamento com o Dr. Écio. Era um caso complexo mas fui muito bem atendido. Meu sorriso ficou perfeito!!!"</p>
+                    <p class="font-bold">- Vallecilla</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="mb-6 italic">"Excelente clínica! Atendimento completo em um só local. Recomendo muito."</p>
+                    <p class="font-bold">- Sato</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="mb-6 italic">"Atendimento excelente, ágil e de comprometimento com o cliente."</p>
+                    <p class="font-bold">- De</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="scroll-mt-28 bg-dark text-white py-16">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold mb-6">Oralclin Odontologia</h3>
+                <p class="text-gray-400 mb-6">
+                    Av. Nossa Sra. Aparecida, 599 – Seminário<br>
+                    Curitiba – PR, 80440-000
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <i class="fas fa-phone text-secondary"></i>
+                        <span>(41) 3345-3111</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fab fa-whatsapp text-secondary"></i>
+                        <span>(41) 99216-9716</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col items-start md:items-end">
+                <p class="mb-6 text-gray-400">Pronto para transformar seu sorriso?</p>
+                <button onclick="openWhatsApp('Vi o rodapé do site e quero entrar em contato.')"
+                        class="bg-secondary px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-secondary transition w-full md:w-auto text-center focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-white focus-visible:outline-none"
+                        aria-label="Fale conosco pelo WhatsApp">
+                    Fale Conosco
+                </button>
+            </div>
+        </div>
+        <div class="text-center mt-12 text-gray-600 text-sm">
+            &copy; 2026 Oralclin. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <button onclick="openWhatsApp('Olá! Preciso de ajuda urgente / informações.')"
+            class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center text-3xl hover:bg-green-600 hover:scale-110 transition z-50 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-green-600 focus-visible:outline-none"
+            aria-label="Atendimento rápido via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+
+    <!-- JavaScript for Contextual WhatsApp -->
+    <script>
+        /**
+         * Opens WhatsApp with a specific contextual message.
+         * This improves marketing attribution by letting the clinic know exactly which button was clicked.
+         *
+         * @param {string} message - The message to pre-fill in WhatsApp
+         */
+        function openWhatsApp(message) {
+            const phoneNumber = '5541992169716'; // Number from the original site
+
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(message);
+
+            // Construct the URL
+            const url = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+            // Open in new tab
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
