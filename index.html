@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oralclin Odontologia Integrada - Implantes e Próteses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1e3a8a', // blue-900
+                            light: '#eff6ff', // blue-50
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800 antialiased">
+    <!-- Header -->
+    <header class="bg-brand-blue text-white py-4 fixed w-full top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight">Oralclin</div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#hero" class="hover:text-blue-200 transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-blue rounded px-2 py-1 outline-none">Início</a>
+                <a href="#implantes" class="hover:text-blue-200 transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-blue rounded px-2 py-1 outline-none">Implantes</a>
+                <a href="#proteses" class="hover:text-blue-200 transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-blue rounded px-2 py-1 outline-none">Próteses</a>
+                <a href="#contato" class="hover:text-blue-200 transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-blue rounded px-2 py-1 outline-none">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-brand-light py-20 scroll-mt-20">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-brand-blue mb-6">Recupere seu Sorriso e Autoestima</h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Especialistas em Implantes Dentários e Próteses com tecnologia avançada e atendimento humanizado.</p>
+                <a href="https://wa.me/554133453111"
+                   data-context="Hero Banner"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full transition-colors shadow-lg hover:shadow-xl focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 outline-none">
+                    Agendar Avaliação Gratuita
+                </a>
+            </div>
+        </section>
+
+        <!-- Implantes Section -->
+        <section id="implantes" class="py-16 scroll-mt-20">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <!-- Placeholder for image -->
+                        <div class="bg-gray-200 h-64 w-full rounded-lg flex items-center justify-center text-gray-500">
+                            Imagem de Implante
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold text-brand-blue mb-4">Implantes Dentários</h2>
+                        <p class="text-gray-600 mb-6">A solução definitiva para a perda de dentes. Nossos implantes oferecem segurança, conforto e uma estética natural.</p>
+                        <ul class="list-disc list-inside text-gray-600 mb-8 space-y-2">
+                            <li>Cirurgia guiada sem cortes (quando indicado)</li>
+                            <li>Materiais de alta qualidade</li>
+                            <li>Recuperação rápida</li>
+                        </ul>
+                        <a href="https://wa.me/554133453111"
+                           data-context="Seção Implantes"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-block bg-brand-blue hover:bg-blue-800 text-white font-semibold py-2 px-6 rounded transition-colors focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2 outline-none">
+                            Saiba mais sobre Implantes
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Próteses Section -->
+        <section id="proteses" class="py-16 bg-gray-50 scroll-mt-20">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                     <div class="md:w-1/2">
+                        <!-- Placeholder for image -->
+                        <div class="bg-gray-200 h-64 w-full rounded-lg flex items-center justify-center text-gray-500">
+                            Imagem de Prótese
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold text-brand-blue mb-4">Próteses Dentárias</h2>
+                        <p class="text-gray-600 mb-6">Devolva a função mastigatória e a beleza do seu sorriso com nossas próteses fixas e removíveis personalizadas.</p>
+                        <a href="https://wa.me/554133453111"
+                           data-context="Seção Próteses"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-block bg-brand-blue hover:bg-blue-800 text-white font-semibold py-2 px-6 rounded transition-colors focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2 outline-none">
+                            Conhecer opções de Próteses
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contato" class="bg-gray-900 text-white py-12">
+            <div class="container mx-auto px-4 text-center md:text-left">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Oralclin</h3>
+                        <p class="text-gray-400">Excelência em odontologia integrada.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Contato</h3>
+                        <p class="text-gray-400 mb-2">Av. Nossa Senhora Aparecida, 599 - Seminário, Curitiba - PR</p>
+                        <p class="text-gray-400 mb-2">(41) 3345-3111</p>
+                    </div>
+                    <div>
+                         <h3 class="text-xl font-bold mb-4">Agende Agora</h3>
+                         <a href="https://wa.me/554133453111"
+                            data-context="Rodapé"
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded transition-colors focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 outline-none">
+                            Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-500">
+                    &copy; 2024 Oralclin Odontologia Integrada. Todos os direitos reservados.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const whatsappLinks = document.querySelectorAll('a[data-context]');
+
+            whatsappLinks.forEach(link => {
+                // Store original href
+                link.setAttribute('data-original-href', link.href);
+
+                link.addEventListener('click', (e) => {
+                    const context = link.getAttribute('data-context');
+                    const originalHref = link.getAttribute('data-original-href');
+
+                    if (context && originalHref) {
+                        const message = `Olá, vim através do ${context}. Gostaria de mais informações.`;
+                        const encodedMessage = encodeURIComponent(message);
+
+                        // Check if originalHref already has query params
+                        const separator = originalHref.includes('?') ? '&' : '?';
+                        const newHref = `${originalHref}${separator}text=${encodedMessage}`;
+
+                        link.href = newHref;
+
+                        // Small timeout to reset so if they click again/cancel it doesn't double stack (though we use originalHref so it should be fine)
+                        setTimeout(() => {
+                            link.href = originalHref;
+                        }, 100);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
