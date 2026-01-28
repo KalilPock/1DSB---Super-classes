@@ -1,0 +1,13 @@
+{
+  "name": "oralclin-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Oralclin",
+  "scripts": {
+    "test": "echo 'Running verification...' && python3 verify_ux.py",
+    "lint": "echo 'No linting setup yet'",
+    "format": "echo 'No format setup yet'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
