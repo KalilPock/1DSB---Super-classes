@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oralclin Odontologia Integrada - Implantes e Próteses</title>
+    <meta name="description" content="Implante Dentário em 24 horas, Sem Dor, Sem Corte e com Recuperação Rápida em Curitiba.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#1e3a8a',
+                        'brand-light': '#eff6ff',
+                        'brand-gold': '#d4af37', // Assuming a gold accent based on "premium" feel
+                    },
+                    fontFamily: {
+                        sans: ['system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        /* Custom styles */
+        .btn-primary {
+            @apply bg-green-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-green-700 transition-all duration-300 transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-green-600 focus-visible:outline-none flex items-center justify-center gap-2;
+        }
+        .section-padding {
+            @apply py-16 md:py-24;
+        }
+        .container-custom {
+            @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased pt-20">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-brand-blue shadow-lg border-b border-blue-800">
+        <div class="container-custom h-20 flex items-center justify-between">
+            <a href="#top" class="focus-visible:ring-2 focus-visible:ring-white rounded">
+                <img src="https://oralclin.com.br/wp-content/uploads/2023/04/marca-oralclin.png" alt="Oralclin Logo" class="h-12 brightness-0 invert">
+            </a>
+            <nav class="hidden md:flex space-x-6 text-white text-sm font-medium">
+                <a href="#top" class="hover:text-brand-light transition focus-visible:ring-2 focus-visible:ring-white rounded px-2 py-1">Avaliação Gratuita</a>
+                <a href="#porque" class="hover:text-brand-light transition focus-visible:ring-2 focus-visible:ring-white rounded px-2 py-1">Por que a Oralclin?</a>
+                <a href="#resultados" class="hover:text-brand-light transition focus-visible:ring-2 focus-visible:ring-white rounded px-2 py-1">Resultados</a>
+                <a href="#sobre" class="hover:text-brand-light transition focus-visible:ring-2 focus-visible:ring-white rounded px-2 py-1">Sobre</a>
+                <a href="#especialidades" class="hover:text-brand-light transition focus-visible:ring-2 focus-visible:ring-white rounded px-2 py-1">Especialidades</a>
+                <a href="#contato" class="bg-white text-brand-blue px-4 py-2 rounded hover:bg-brand-light transition focus-visible:ring-2 focus-visible:ring-white">Contato</a>
+            </nav>
+            <!-- Mobile Menu Button (simplified) -->
+            <button class="md:hidden text-white p-2 focus-visible:ring-2 focus-visible:ring-white rounded" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="bg-brand-light section-padding relative overflow-hidden">
+        <div class="container-custom grid md:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-brand-blue leading-tight mb-6">
+                    Implante Dentário em <span class="text-blue-600">24 horas</span>,<br> Sem Dor, Sem Corte e com Recuperação Rápida
+                </h1>
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    Na Oralclin, você conta com alta tecnologia, atendimento humanizado e especialistas em implantes para transformar seu sorriso em 24 horas.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/5541992169716?text=Oi%20Luca!%20Vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20implantes."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-primary"
+                       data-context="Hero Top">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        AGENDAR MINHA AVALIAÇÃO
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://oralclin.com.br/wp-content/uploads/2025/10/freepik_a_realistic_photograph_showing_a_45yearold_woman_s_12836-1024x585.webp"
+                     alt="Paciente sorrindo"
+                     class="rounded-xl shadow-2xl w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="porque" class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <span class="text-brand-blue font-bold tracking-wider uppercase text-sm">A Melhor da Região</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Por que escolher a Oralclin Curitiba?</h2>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Somos a maior e mais moderna clínica de Curitiba especializada em implantes dentários. Tecnologia de ponta e atendimento humanizado.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/iconstwo-01.svg" alt="" class="h-12 w-12 mb-4">
+                    <h3 class="text-xl font-bold text-brand-blue mb-2">Pagamento Flexível</h3>
+                    <p class="text-gray-600">Cartão de Crédito, débito, pix e boleto mediante aprovação.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/iconstwo-05.svg" alt="" class="h-12 w-12 mb-4">
+                    <h3 class="text-xl font-bold text-brand-blue mb-2">Escaneamento 3D</h3>
+                    <p class="text-gray-600">Veja como ficará o seu sorriso antes mesmo de realizar o tratamento!</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/iconstwo-03.svg" alt="" class="h-12 w-12 mb-4">
+                    <h3 class="text-xl font-bold text-brand-blue mb-2">Tecnologia Exclusiva</h3>
+                    <p class="text-gray-600">Cirurgia guiada, anestesia com gás do riso, implante sem corte.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/iconstwo-02.svg" alt="" class="h-12 w-12 mb-4">
+                    <h3 class="text-xl font-bold text-brand-blue mb-2">Implantes em 24h</h3>
+                    <p class="text-gray-600">Prótese definitiva a partir de 30 dias com recuperação rápida.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/iconstwo-04.svg" alt="" class="h-12 w-12 mb-4">
+                    <h3 class="text-xl font-bold text-brand-blue mb-2">Laboratório Próprio</h3>
+                    <p class="text-gray-600">Mais agilidade e qualidade no seu tratamento.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                 <a href="https://wa.me/5541992169716?text=Oi%20Luca!%20Vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20implantes."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary inline-flex"
+                   data-context="Why Section">
+                    AGENDAR MINHA AVALIAÇÃO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="resultados" class="section-padding bg-brand-light">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-blue">Transformações</h2>
+                <p class="mt-4 text-gray-600">Resultados de nossos pacientes</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Excelente clinica! Atendimento completo em um só local!"</p>
+                    <p class="font-bold text-brand-blue">- Sato</p>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Fiz o meu tratamento com o Dr. Écio. Era um caso complexo mas fui muito bem atendido. Meu sorriso ficou perfeito!!!"</p>
+                    <p class="font-bold text-brand-blue">- Vallecilla</p>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"A melhor clínica q já fui em Rio Branco atendimento maravilhoso"</p>
+                    <p class="font-bold text-brand-blue">- Lima</p>
+                </div>
+            </div>
+             <div class="mt-12 text-center">
+                 <a href="https://wa.me/5541992169716?text=Oi%20Luca!%20Vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20implantes."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary inline-flex"
+                   data-context="Testimonials Section">
+                    AGENDAR MINHA AVALIAÇÃO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="sobre" class="section-padding bg-white">
+        <div class="container-custom grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                 <img src="https://oralclin.com.br/wp-content/uploads/2025/04/OralClin-nosso-espaco.webp" alt="Espaço Oralclin" class="rounded-lg shadow-lg">
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-blue mb-6">SOBRE NÓS</h2>
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Conheça a Oralclin Curitiba: Tradição, Tecnologia e Cuidado com Você</h3>
+                <p class="text-gray-600 mb-4">
+                    Há mais de 35 anos transformando sorrisos em Curitiba e região, a Oralclin se tornou referência em tratamentos odontológicos avançados, especialmente em implantes dentários e prótese protocolo sob implante.
+                </p>
+                <p class="text-gray-600 mb-8">
+                    Somos a maior clínica odontológica de Curitiba, com infraestrutura moderna, laboratório próprio e tecnologia de ponta — tudo pensado para garantir conforto, agilidade e qualidade em cada etapa do seu tratamento.
+                </p>
+                 <a href="https://wa.me/5541992169716?text=Oi%20Luca!%20Vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20implantes."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary inline-flex"
+                   data-context="About Section">
+                    AGENDAR MINHA AVALIAÇÃO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties -->
+    <section id="especialidades" class="section-padding bg-gray-50">
+        <div class="container-custom">
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-blue text-center mb-12">Conheça nossas demais especialidades</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="text-center p-4 bg-white rounded shadow hover:-translate-y-1 transition duration-300">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/esp_1_01.webp" alt="Protocolo" class="w-16 h-16 mx-auto mb-2 object-contain">
+                    <h3 class="font-bold text-gray-800">Protocolo Dentário</h3>
+                </div>
+                 <!-- Item 2 -->
+                <div class="text-center p-4 bg-white rounded shadow hover:-translate-y-1 transition duration-300">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/esp_1_02.webp" alt="Implante" class="w-16 h-16 mx-auto mb-2 object-contain">
+                    <h3 class="font-bold text-gray-800">Implante Dentário</h3>
+                </div>
+                 <!-- Item 3 -->
+                <div class="text-center p-4 bg-white rounded shadow hover:-translate-y-1 transition duration-300">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/esp_1_03.webp" alt="Facetas" class="w-16 h-16 mx-auto mb-2 object-contain">
+                    <h3 class="font-bold text-gray-800">Facetas em Resina</h3>
+                </div>
+                 <!-- Item 4 -->
+                <div class="text-center p-4 bg-white rounded shadow hover:-translate-y-1 transition duration-300">
+                    <img src="https://oralclin.com.br/wp-content/uploads/2025/10/esp_1_04.webp" alt="Invisalign" class="w-16 h-16 mx-auto mb-2 object-contain">
+                    <h3 class="font-bold text-gray-800">Invisalign</h3>
+                </div>
+                <!-- Add more as needed based on scrape, keeping it brief for now -->
+            </div>
+             <div class="mt-12 text-center">
+                 <a href="https://wa.me/5541992169716?text=Oi%20Luca!%20Vim%20do%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20implantes."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-primary inline-flex"
+                   data-context="Specialties Section">
+                    AGENDAR MINHA AVALIAÇÃO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contato" class="bg-brand-blue text-white pt-16 pb-8">
+        <div class="container-custom grid md:grid-cols-2 gap-12 mb-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Estamos Perto de Você!</h2>
+                <p class="mb-6 opacity-90">Nossa equipe está sempre aqui para conversar e tirar dúvidas.</p>
+
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.506-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.084 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        <a href="https://wa.me/5541992169716" class="hover:underline text-lg font-bold focus-visible:ring-2 focus-visible:ring-white rounded px-1" data-context="Footer Phone">(41) 99216-9716</a>
+                    </div>
+                     <div class="flex items-start gap-3">
+                        <svg class="w-6 h-6 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <p>Av. Nossa Sra. Aparecida, 599 – Seminário,<br>Curitiba – PR, 80440-000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                <iframe src="https://maps.google.com/maps?q=Av.%20N.%20Sra.%20Aparecida%2C%20599%20-%20Semin%C3%A1rio%2C%20Curitiba%20-%20PR%2C%2080440-000&t=m&z=16&output=embed&iwloc=near"
+                        width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="container-custom border-t border-blue-800 pt-8 text-center text-sm opacity-60">
+            <p>&copy; 2026 Oralclin Odontologia Integrada. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Tracking Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contextLinks = document.querySelectorAll('a[data-context]');
+
+            contextLinks.forEach(link => {
+                const originalHref = link.href;
+                const context = link.getAttribute('data-context');
+
+                // Store original for reference
+                link.setAttribute('data-original-href', originalHref);
+
+                try {
+                    const url = new URL(originalHref);
+                    const params = new URLSearchParams(url.search);
+                    let text = params.get('text') || 'Olá!';
+
+                    // Append context
+                    const contextString = ` - Vim de: ${context}`;
+
+                    if (!text.includes(contextString)) {
+                        text += contextString;
+                        params.set('text', text);
+                        url.search = params.toString();
+                        link.href = url.toString();
+                    }
+                } catch (e) {
+                    console.error('Error updating WhatsApp link:', e);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
