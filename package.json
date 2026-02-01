@@ -1,0 +1,7 @@
+{
+  "name": "oralclin-lp",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "python3 verify_ux.py"
+  }
+}
